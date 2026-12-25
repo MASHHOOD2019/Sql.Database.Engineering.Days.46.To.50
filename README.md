@@ -26,3 +26,18 @@ Run it:
 cd day-46-inventory-reservations
 python3 test_reservations.py  # real SQLite verification
 ```
+
+## Day 47: Double-Entry Ledger
+
+[`day-47-double-entry-ledger/`](day-47-double-entry-ledger/) - accounting
+invariants enforced by the database itself: entries must balance before
+posting, posted entries are immutable (corrections are reversing entries),
+amounts are positive integer minor units, and a unique `external_ref` makes
+posting idempotent. Includes account-balance and trial-balance views.
+
+![Day 47 actual verification output](docs/screenshots/day-47-output.svg)
+
+```bash
+cd day-47-double-entry-ledger
+python3 verify.py
+```

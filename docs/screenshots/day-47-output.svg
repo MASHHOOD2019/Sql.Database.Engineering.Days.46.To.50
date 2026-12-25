@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="152" viewBox="0 0 920 152" role="img" aria-label="Day 47 - Double-entry ledger, actual verification output">
+<style>.cmd{font:600 15px ui-monospace,Menlo,Consolas,monospace;fill:#7ee787}.out{font:15px ui-monospace,Menlo,Consolas,monospace;fill:#e6edf3}.t{font:600 16px system-ui,sans-serif;fill:#f0f6fc}</style>
+<rect width="920" height="152" rx="12" fill="#0d1117"/>
+<circle cx="24" cy="24" r="6" fill="#ff5f57"/><circle cx="44" cy="24" r="6" fill="#febc2e"/><circle cx="64" cy="24" r="6" fill="#28c840"/>
+<text x="84" y="30" class="t">Day 47 - Double-entry ledger, actual verification output</text>
+<text x="24" y="56" class="cmd">$ python3 verify.py</text><text x="24" y="78" class="out">double-entry-ledger: all checks passed (balances={&#x27;1000&#x27;: 110000, &#x27;4000&#x27;: 150000, &#x27;5000&#x27;:</text><text x="24" y="100" class="out">40000}, trial balance nets to 0, unbalanced/single-line/replay/both-sides/edit-posted/unpost</text><text x="24" y="122" class="out">rejected)</text>
+</svg>
